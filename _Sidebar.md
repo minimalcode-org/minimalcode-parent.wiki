@@ -1,1 +1,1 @@
-Beans: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.minimalcode/minimalcode-reflect/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.minimalcode/minimalcode-reflect/)
+ 
